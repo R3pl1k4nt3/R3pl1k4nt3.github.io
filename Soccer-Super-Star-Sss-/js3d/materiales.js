@@ -1,0 +1,1 @@
+import*as o from"three";const a={};let e=null;function n(){return e=e||new o.TextureLoader().loadAsync(new URL("../3d/hormigon.webp",import.meta.url).href).then(r=>{r.wrapS=r.wrapT=o.RepeatWrapping,r.anisotropy=4,a.hormigon=r}).catch(()=>{e=null})}export{a as TEX,n as cargaMateriales};

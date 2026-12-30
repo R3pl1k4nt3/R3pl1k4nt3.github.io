@@ -1,0 +1,23 @@
+Estos archivos contienen versiones simplificadas de objetos de colecciones SimReady.
+Licencia de todos los originales: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+marcas.glb (lata, botella de agua y bolsa) y las gafas de moda.glb
+  Autor: NVIDIA (SimReady Assets)
+  Original: https://huggingface.co/datasets/nvidia/simready-assets
+  Copias en .glb usadas como partida: https://huggingface.co/datasets/codepawl/simready-glb
+
+Perfume y auriculares de moda.glb
+  Autor: projectsim by Kaedim
+  Original: https://huggingface.co/datasets/projectsim/simready-assets
+
+coche.glb y coche.webp
+  Autor: TSB3DMODELS (Sketchfab), https://sketchfab.com/3d-models/19a2ee7b29914c90bfc5e008aa6fded5
+  Tomado de: https://huggingface.co/datasets/UCLA-VAIL/UrbanVerse-SimReady-Validated
+
+zapatilla.glb y zapatilla.webp
+  Autor: ALLSIDES (SimReady Scanned Objects), zapatilla de boxeo escaneada
+  Original: https://huggingface.co/datasets/ALLSIDES/simready-scanned-objects
+
+Cambios: menos triángulos, sin etiquetas ni logotipos originales, colores y materiales nuevos, zona para el
+logotipo del juego y ruedas separadas en el coche.

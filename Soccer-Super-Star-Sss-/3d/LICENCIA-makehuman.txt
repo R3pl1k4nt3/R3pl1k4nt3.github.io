@@ -1,0 +1,8 @@
+Los retratos de personas (carpeta retratos/) se dibujan con la malla humana base de MakeHuman / MPFB
+(https://github.com/makehumancommunity), publicada por la MakeHuman Community con licencia
+CC0 1.0 (dominio público): https://creativecommons.org/publicdomain/zero/1.0/
+
+El futbolista de los partidos (3d/futbolista.glb) usa la misma malla: 3d/fuente/cuerpo.py.
+
+Los datos se toman del paquete «anny» de PyPI (carpeta anny/data/mpfb2). Pelo, barba, ropa, luces
+y dibujo son del proyecto: 3d/fuente/personas.py. Todas las personas son inventadas.
