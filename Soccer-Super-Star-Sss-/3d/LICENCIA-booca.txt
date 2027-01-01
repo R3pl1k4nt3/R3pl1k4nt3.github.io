@@ -1,0 +1,10 @@
+3d/duelos.bin y 3d/paradas.bin llevan movimientos de Booca All Sports (Copyright 2026 Booca, Inc., booca.org).
+Motions and muscle data: Booca All Sports, booca.org, CC BY 4.0
+https://github.com/marcohildebrandmh-ops/booca-all-sports
+https://creativecommons.org/licenses/by/4.0/
+
+Cambios: pasados al esqueleto y a la talla de nuestros futbolistas, con menos imágenes por segundo, en espejo para el otro lado y
+unidos a las carreras y gestos del juego (3d/fuente/duelos.py y js3d/duelos.js). js/poses2d.js lleva posturas sacadas de ellos.
+
+Algunos movimientos de Booca llevan partes grabadas de la base de datos de la Universidad Carnegie Mellon:
+The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217.
