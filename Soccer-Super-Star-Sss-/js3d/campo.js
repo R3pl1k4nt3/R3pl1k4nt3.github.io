@@ -1,3 +1,4 @@
+/*! Estrella del Balon (c) 2027 ALex. Todos los derechos reservados. Codigo propio; terceros conservan su licencia (ver /3d/LICENCIA-*.txt y three.js). */
 import*as e from"three";const h=105,M=68,j={x:38,z0:-5.8,z1:110.8};let v=null,x=null;function T(){return x=x||new e.TextureLoader().loadAsync(new URL("../3d/cesped.webp",import.meta.url).href).then(o=>{o.wrapS=o.wrapT=e.RepeatWrapping,o.anisotropy=8,v=o}).catch(()=>{x=null})}const y=`
 uniform sampler2D uCe;uniform vec3 uTono;
 float franja(vec2 p){float z=p.y/5.5,f=max(fwidth(z),0.012);float s=fract(z*0.5);return smoothstep(0.0,f,s)-smoothstep(0.5,0.5+f,s);}

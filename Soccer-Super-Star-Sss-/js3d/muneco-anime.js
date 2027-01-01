@@ -1,3 +1,4 @@
+/*! Estrella del Balon (c) 2027 ALex. Todos los derechos reservados. Codigo propio; terceros conservan su licencia (ver /3d/LICENCIA-*.txt y three.js). */
 import*as B from"three";const z=(o,t,l)=>new B.Vector3(o,t,l),T=1.545,G=1.15,J=o=>T+(o-T)*G,Q=`
 if(pieza>8.5){
  float cu=smoothstep(1.500,${(T+.03).toFixed(3)},position.y),men=smoothstep(1.632,1.555,position.y);

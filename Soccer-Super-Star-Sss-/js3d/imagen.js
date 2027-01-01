@@ -1,3 +1,4 @@
+/*! Estrella del Balon (c) 2027 ALex. Todos los derechos reservados. Codigo propio; terceros conservan su licencia (ver /3d/LICENCIA-*.txt y three.js). */
 import*as r from"three";const w=1;r.ShaderChunk.tonemapping_pars_fragment=r.ShaderChunk.tonemapping_pars_fragment.replace("vec3 CustomToneMapping( vec3 color ) { return color; }",`
 vec3 pelicula(vec3 x){
  const float a=1.05,m=0.24,l=0.36,c=1.22;

@@ -1,3 +1,4 @@
+/*! Estrella del Balon (c) 2027 ALex. Todos los derechos reservados. Codigo propio; terceros conservan su licencia (ver /3d/LICENCIA-*.txt y three.js). */
 var GFX={svg:{"cuerpo/camiseta-dentro-manga-corta-delgado":`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 520" width="200" height="520">
   <defs>
     <linearGradient id="camiseta-dentro-manga-corta-delgado-luz" x1="12%" y1="8%" x2="82%" y2="88%">

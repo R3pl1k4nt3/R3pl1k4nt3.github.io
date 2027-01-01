@@ -1,1 +1,2 @@
+/*! Estrella del Balon (c) 2027 ALex. Todos los derechos reservados. Codigo propio; terceros conservan su licencia (ver /3d/LICENCIA-*.txt y three.js). */
 import*as o from"three";const a={};let e=null;function n(){return e=e||new o.TextureLoader().loadAsync(new URL("../3d/hormigon.webp",import.meta.url).href).then(r=>{r.wrapS=r.wrapT=o.RepeatWrapping,r.anisotropy=4,a.hormigon=r}).catch(()=>{e=null})}export{a as TEX,n as cargaMateriales};
